@@ -1,0 +1,9 @@
+{
+  "name": "smm-proxy-function",
+  "version": "1.0.0",
+  "description": "A secure proxy function for the SMM panel.",
+  "main": "api/proxy.js",
+  "scripts": {
+    "start": "node api/proxy.js"
+  }
+}
